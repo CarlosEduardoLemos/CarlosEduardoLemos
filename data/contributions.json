@@ -2,15 +2,11 @@
   "schema_version": 1,
   "source": "github-graphql",
   "username": "CarlosEduardoLemos",
-  "updated_at": "2026-12-05T11:15:29.513695Z",
-  "from": "2025-12-06",
-  "to": "2026-12-05",
+  "updated_at": "2026-12-06T10:59:58.569607Z",
+  "from": "2025-12-07",
+  "to": "2026-12-06",
   "total": 399,
   "days": [
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1465,6 +1461,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0
     }
   ]
